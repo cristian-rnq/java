@@ -8,10 +8,10 @@ public class Garage {
     private String direccion;
     private Vehicule[] vehicule;
 
-    public Garage(String name, Vehicule[] vehicule, String direccion) {
+    public Garage(String name, String direccion, Vehicule[] vehicule) {
         this.name = name;
-        this.vehicule = vehicule;
         this.direccion = direccion;
+        this.vehicule = vehicule;
     }
 
     public String getName() {
@@ -22,20 +22,20 @@ public class Garage {
         this.name = name;
     }
 
-    public Vehicule[] getVehicule() {
-        return vehicule;
-    }
-
-    public void setVehicule(Vehicule[] vehicule) {
-        this.vehicule = vehicule;
-    }
-
     public String getDireccion() {
         return direccion;
     }
 
     public void setDireccion(String direccion) {
         this.direccion = direccion;
+    }
+
+    public Vehicule[] getVehicule() {
+        return vehicule;
+    }
+
+    public void setVehicule(Vehicule[] vehicule) {
+        this.vehicule = vehicule;
     }
 
     @Override

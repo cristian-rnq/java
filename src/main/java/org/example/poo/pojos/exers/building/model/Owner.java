@@ -1,4 +1,4 @@
-package org.example.poo.pojos.exers.building;
+package org.example.poo.pojos.exers.building.model;
 
 import java.util.Objects;
 
