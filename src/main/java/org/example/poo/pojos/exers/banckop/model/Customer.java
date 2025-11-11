@@ -1,4 +1,4 @@
-package org.example.poo.pojos.exers.backop.model;
+package org.example.poo.pojos.exers.banckop.model;
 
 import java.util.Objects;
 

@@ -1,8 +1,7 @@
 package org.example.poo.pojos.exers.tallerop.reades;
 
 import org.example.poo.pojos.exers.tallerop.model.Garage;
-import org.example.poo.pojos.exers.tallerop.model.Vehicule;
-import org.example.poo.pojos.exers.tallerop.model.VehiculeType;
+import org.example.poo.pojos.exers.tallerop.model.Vehicle;
 
 import java.util.Scanner;
 
@@ -16,23 +15,5 @@ public class GarageRead {
         this.vehiculeReader = vehiculeReader;
     }
 
-    public Garage read(){
-        System.out.println("Introduce los datos del garaje");
-        String nameGarage = scanner.nextLine();
-
-        System.out.println("Direccion del garaje");
-        String direction = scanner.nextLine();
-
-        System.out.println("Eliga su vehiculo");
-        int option = scanner.nextInt();
-        scanner.nextLine();
-
-        Vehicule[] vehicules = new Vehicule[option];
-
-        for (int i = 0; i < vehicules.length; i++) {
-            vehicules[i] = vehiculeReader.read();
-        }
-        return new Garage(nameGarage, direction, vehicules);
-    }
-
 }
+

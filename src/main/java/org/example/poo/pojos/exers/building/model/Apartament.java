@@ -8,9 +8,10 @@ public class Apartament {
     private String door;
     private Owner[] owners;
 
-    public Apartament(String door, int plant, Owner[] owners) {
-        this.door = door;
+
+    public Apartament(int plant, String door, Owner[] owners) {
         this.plant = plant;
+        this.door = door;
         this.owners = owners;
     }
 

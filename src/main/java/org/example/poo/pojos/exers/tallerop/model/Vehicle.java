@@ -2,14 +2,14 @@ package org.example.poo.pojos.exers.tallerop.model;
 
 import java.util.Objects;
 
-public class Vehicule {
+public class Vehicle {
 
     private VehiculeType vehiculo;
     private int velocidad;
     private String color;
     private String matricula;
 
-    public Vehicule(VehiculeType vehiculo, int velocidad, String color, String matricula) {
+    public Vehicle(VehiculeType vehiculo, int velocidad, String color, String matricula) {
         this.vehiculo = vehiculo;
         this.velocidad = velocidad;
         this.color = color;
@@ -51,7 +51,7 @@ public class Vehicule {
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
-        Vehicule vehicule = (Vehicule) o;
+        Vehicle vehicule = (Vehicle) o;
         return velocidad == vehicule.velocidad && Objects.equals(vehiculo, vehicule.vehiculo) && Objects.equals(color, vehicule.color) && Objects.equals(matricula, vehicule.matricula);
     }
 

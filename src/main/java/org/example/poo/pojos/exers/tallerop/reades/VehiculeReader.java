@@ -1,6 +1,6 @@
 package org.example.poo.pojos.exers.tallerop.reades;
 
-import org.example.poo.pojos.exers.tallerop.model.Vehicule;
+import org.example.poo.pojos.exers.tallerop.model.Vehicle;
 import org.example.poo.pojos.exers.tallerop.model.VehiculeType;
 
 import java.util.Scanner;
@@ -13,7 +13,8 @@ public class VehiculeReader {
     }
 
     //el Vehicule read es simpre asi
-    public Vehicule read() {
+
+    public Vehicle read() {
         System.out.println("Introduce los datos de los vehiculos");
 
         // el profe puso null ya lo explicara
@@ -50,6 +51,6 @@ public class VehiculeReader {
         System.out.println("Matricula del coche");
         String plate = scanner.nextLine();
 
-        return new Vehicule(vehiculeType,maxSpeed,color,plate);
+        return new Vehicle(vehiculeType,maxSpeed,color,plate);
     }
 }

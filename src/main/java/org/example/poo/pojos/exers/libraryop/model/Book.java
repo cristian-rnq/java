@@ -7,21 +7,29 @@ public class Book {
     private String isbn;
     private String titulo;
     private int age;
-    private Autor[] autores;
+    private Author[] authors;
 
-    public Book(String isbn, String titulo, int age, Autor[] autores) {
+    public Book(String isbn, String titulo, int age, Author[] authors) {
         this.isbn = isbn;
         this.titulo = titulo;
         this.age = age;
-        this.autores = autores;
+        this.authors = authors;
     }
 
-    public Autor[] getAutores() {
-        return autores;
+    public boolean hasAuthor(String nif){
+        for (Author author : authors){
+            if (author.getNif().equals(nif))
+                return true;
+        }
+        return false;
     }
 
-    public void setAutores(Autor[] autores) {
-        this.autores = autores;
+    public String getIsbn() {
+        return isbn;
+    }
+
+    public void setIsbn(String isbn) {
+        this.isbn = isbn;
     }
 
     public String getTitulo() {
@@ -40,24 +48,24 @@ public class Book {
         this.age = age;
     }
 
-    public String getIsbn() {
-        return isbn;
+    public Author[] getAuthors() {
+        return authors;
     }
 
-    public void setIsbn(String isbn) {
-        this.isbn = isbn;
+    public void setAuthors(Author[] authors) {
+        this.authors = authors;
     }
 
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
         Book book = (Book) o;
-        return age == book.age && Objects.equals(isbn, book.isbn) && Objects.equals(titulo, book.titulo) && Objects.deepEquals(autores, book.autores);
+        return age == book.age && Objects.equals(isbn, book.isbn) && Objects.equals(titulo, book.titulo) && Objects.deepEquals(authors, book.authors);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(isbn, titulo, age, Arrays.hashCode(autores));
+        return Objects.hash(isbn, titulo, age, Arrays.hashCode(authors));
     }
 
     @Override
@@ -66,7 +74,7 @@ public class Book {
                 "isbn='" + isbn + '\'' +
                 ", titulo='" + titulo + '\'' +
                 ", age=" + age +
-                ", autores=" + Arrays.toString(autores) +
+                ", authors=" + Arrays.toString(authors) +
                 '}';
     }
 }

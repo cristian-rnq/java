@@ -4,10 +4,10 @@ import org.example.poo.pojos.exers.institutoop.model.Studient;
 
 import java.util.Scanner;
 
-public class StudientRead {
+public class StudientReader {
     private final Scanner scanner;
 
-    public StudientRead(Scanner scanner) {
+    public StudientReader(Scanner scanner) {
         this.scanner = scanner;
     }
 

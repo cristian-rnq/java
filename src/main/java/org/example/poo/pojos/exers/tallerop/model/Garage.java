@@ -6,9 +6,9 @@ import java.util.Objects;
 public class Garage {
     private String name;
     private String direccion;
-    private Vehicule[] vehicule;
+    private Vehicle[] vehicule;
 
-    public Garage(String name, String direccion, Vehicule[] vehicule) {
+    public Garage(String name, String direccion, Vehicle[] vehicule) {
         this.name = name;
         this.direccion = direccion;
         this.vehicule = vehicule;
@@ -30,11 +30,11 @@ public class Garage {
         this.direccion = direccion;
     }
 
-    public Vehicule[] getVehicule() {
+    public Vehicle[] getVehicule() {
         return vehicule;
     }
 
-    public void setVehicule(Vehicule[] vehicule) {
+    public void setVehicule(Vehicle[] vehicule) {
         this.vehicule = vehicule;
     }
 
